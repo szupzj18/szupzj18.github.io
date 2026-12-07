@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T09:49:53Z",
+ "generated_at": "2026-12-07T09:47:47Z",
  "source": "Public GitHub data for github.com/szupzj18 (profile, public repos, profile README, public events, public contribution calendar).",
  "profile": {
   "login": "szupzj18",
@@ -16,8 +16,8 @@
    "url": "/skills/"
   },
   "now": "Building small, sharp tools around coding agents — session memory, multi-account, simulator control.",
-  "followers": 14,
-  "following": 15,
+  "followers": 15,
+  "following": 16,
   "created_at": "2018-05-05T12:34:19Z",
   "domain": "chrispan.me"
  },
@@ -335,6 +335,18 @@
  ],
  "repos": [
   {
+   "name": "szupzj18.github.io",
+   "description": "Hello world at chrispan.me",
+   "language": "HTML",
+   "stars": 0,
+   "archived": false,
+   "topics": [],
+   "homepage": "https://chrispan.me/",
+   "url": "https://github.com/szupzj18/szupzj18.github.io",
+   "created_at": "2026-10-15T06:35:52Z",
+   "pushed_at": "2026-12-02T06:46:03Z"
+  },
+  {
    "name": "mnemo",
    "description": "Full-text search across local coding-agent sessions (Claude Code, Codex, Pi) and remote devices",
    "language": "Python",
@@ -344,7 +356,7 @@
    "homepage": "https://szupzj18.github.io/mnemo/",
    "url": "https://github.com/szupzj18/mnemo",
    "created_at": "2026-09-24T08:05:01Z",
-   "pushed_at": "2026-11-26T12:16:39Z"
+   "pushed_at": "2026-12-02T06:45:01Z"
   },
   {
    "name": "toy-web-render",
@@ -357,18 +369,6 @@
    "url": "https://github.com/szupzj18/toy-web-render",
    "created_at": "2025-03-29T07:16:11Z",
    "pushed_at": "2026-11-24T02:32:36Z"
-  },
-  {
-   "name": "szupzj18.github.io",
-   "description": "Hello world at chrispan.me",
-   "language": "HTML",
-   "stars": 0,
-   "archived": false,
-   "topics": [],
-   "homepage": "https://chrispan.me/",
-   "url": "https://github.com/szupzj18/szupzj18.github.io",
-   "created_at": "2026-10-15T06:35:52Z",
-   "pushed_at": "2026-11-23T08:58:31Z"
   },
   {
    "name": "wiki",
@@ -819,43 +819,8 @@
   }
  ],
  "contributions": {
-  "total_last_year": 3721,
+  "total_last_year": 3836,
   "days": [
-   {
-    "date": "2025-11-30",
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-12-01",
-    "count": 6,
-    "level": 1
-   },
-   {
-    "date": "2025-12-02",
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-12-03",
-    "count": 1,
-    "level": 1
-   },
-   {
-    "date": "2025-12-04",
-    "count": 2,
-    "level": 1
-   },
-   {
-    "date": "2025-12-05",
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-12-06",
-    "count": 0,
-    "level": 0
-   },
    {
     "date": "2025-12-07",
     "count": 3,
@@ -2529,7 +2494,7 @@
    {
     "date": "2026-11-06",
     "count": 184,
-    "level": 3
+    "level": 4
    },
    {
     "date": "2026-11-07",
@@ -2568,7 +2533,7 @@
    },
    {
     "date": "2026-11-14",
-    "count": 45,
+    "count": 40,
     "level": 1
    },
    {
@@ -2588,17 +2553,17 @@
    },
    {
     "date": "2026-11-18",
-    "count": 25,
+    "count": 23,
     "level": 1
    },
    {
     "date": "2026-11-19",
-    "count": 323,
+    "count": 306,
     "level": 4
    },
    {
     "date": "2026-11-20",
-    "count": 248,
+    "count": 240,
     "level": 4
    },
    {
@@ -2648,8 +2613,43 @@
    },
    {
     "date": "2026-11-30",
+    "count": 17,
+    "level": 1
+   },
+   {
+    "date": "2026-12-01",
+    "count": 15,
+    "level": 1
+   },
+   {
+    "date": "2026-12-02",
     "count": 11,
     "level": 1
+   },
+   {
+    "date": "2026-12-03",
+    "count": 14,
+    "level": 1
+   },
+   {
+    "date": "2026-12-04",
+    "count": 107,
+    "level": 2
+   },
+   {
+    "date": "2026-12-05",
+    "count": 2,
+    "level": 1
+   },
+   {
+    "date": "2026-12-06",
+    "count": 1,
+    "level": 1
+   },
+   {
+    "date": "2026-12-07",
+    "count": 0,
+    "level": 0
    }
   ]
  }
